@@ -203,9 +203,9 @@
 
         Colemak {
             bindings = <
-&kp Q            &kp W        &kp F         &kp P              &kp G                                                         &kp J        &kp L               &kp U         &kp Y        &kp SEMICOLON
-&hml LEFT_WIN A  &hml LALT R  &hml LCTRL S  &hml LEFT_SHIFT T  &kp D                              &kp ESC                    &kp H        &hmr RIGHT_SHIFT N  &hmr RCTRL E  &hmr LALT I  &hmr RGUI O
-&kp Z            &kp X        &kp C         &kp V              &kp B      &kp LEFT_BRACKET        &kp RIGHT_BRACKET          &kp K        &kp M               &kp COMMA     &kp DOT      &kp SLASH
+&kp Q            &kp W        &kp F         &kp P              &kp B                                                         &kp J        &kp L               &kp U         &kp Y        &kp SEMICOLON
+&hml LEFT_WIN A  &hml LALT R  &hml LCTRL S  &hml LEFT_SHIFT T  &kp G                              &kp ESC                    &kp M        &hmr RIGHT_SHIFT N  &hmr RCTRL E  &hmr LALT I  &hmr RGUI O
+&kp Z            &kp X        &kp C         &kp D              &kp V      &kp LEFT_BRACKET        &kp RIGHT_BRACKET          &kp K        &kp H               &kp COMMA     &kp DOT      &kp SLASH
 &kp LS(LA(TAB))  &kp LA(TAB)  &mkp MB2      &mkp MB1           &lt 1 TAB  &mt LEFT_SHIFT SPACE    &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER                                                 &lt 3 DEL
             >;
 
