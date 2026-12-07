@@ -16,7 +16,7 @@ layers:
   - {t: S, h: LCTRL}
   - {t: T, h: LEFT SHIFT}
   - G
-  - ESC
+  - '&cedil'
   - M
   - {t: N, h: RIGHT SHIFT}
   - {t: E, h: RCTRL}
