@@ -124,7 +124,7 @@
         cedil: cedil {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp SQT &kp SPACE &kp C>;
+            bindings = <&kp SQT &kp C>;
             label = "CEDIL";
         };
     };
