@@ -120,6 +120,13 @@
             bindings = <&kp GRAVE &kp SPACE>;
             label = "SPACEGRAVE";
         };
+
+        cedil: cedil {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp SQT &kp SPACE &kp C>;
+            label = "CEDIL";
+        };
     };
 
     behaviors {
@@ -204,7 +211,7 @@
         Colemak {
             bindings = <
 &kp Q            &kp W        &kp F         &kp P              &kp B                                                         &kp J        &kp L               &kp U         &kp Y        &kp SEMICOLON
-&hml LEFT_WIN A  &hml LALT R  &hml LCTRL S  &hml LEFT_SHIFT T  &kp G                              &kp ESC                    &kp M        &hmr RIGHT_SHIFT N  &hmr RCTRL E  &hmr LALT I  &hmr RGUI O
+&hml LEFT_WIN A  &hml LALT R  &hml LCTRL S  &hml LEFT_SHIFT T  &kp G                              &cedil                     &kp M        &hmr RIGHT_SHIFT N  &hmr RCTRL E  &hmr LALT I  &hmr RGUI O
 &kp Z            &kp X        &kp C         &kp D              &kp V      &kp LEFT_BRACKET        &kp RIGHT_BRACKET          &kp K        &kp H               &kp COMMA     &kp DOT      &kp SLASH
 &kp LS(LA(TAB))  &kp LA(TAB)  &mkp MB2      &mkp MB1           &lt 1 TAB  &mt LEFT_SHIFT SPACE    &mt RIGHT_SHIFT BACKSPACE  &lt 2 ENTER                                                 &lt 3 DEL
             >;
