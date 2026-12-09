@@ -5,7 +5,7 @@ layers:
   - W
   - F
   - P
-  - G
+  - B
   - J
   - L
   - U
@@ -15,9 +15,9 @@ layers:
   - {t: R, h: LALT}
   - {t: S, h: LCTRL}
   - {t: T, h: LEFT SHIFT}
-  - D
-  - ESC
-  - H
+  - G
+  - '&cedil'
+  - M
   - {t: N, h: RIGHT SHIFT}
   - {t: E, h: RCTRL}
   - {t: I, h: LALT}
@@ -25,12 +25,12 @@ layers:
   - Z
   - X
   - C
+  - D
   - V
-  - B
   - '['
   - ']'
   - K
-  - M
+  - H
   - ','
   - .
   - /
